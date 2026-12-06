@@ -1,14 +1,16 @@
 # Ruined City
 
-A side-scrolling zombie survival game that runs in the browser. Single HTML file, no dependencies.
+A side-scrolling zombie survival platformer by Phoenix Studios. One HTML file, no dependencies, runs in any modern browser.
 
 **Controls**
-- Desktop: A/D or arrow keys to move, W/Up/Space to jump, F/J/Enter to attack, G/K to shoot (once you have the gun)
+- Desktop: A/D or arrow keys to move, W/Up/Space to jump, F/J/Enter to attack, G/K to shoot (when you have a gun)
 - Mobile: on-screen buttons
 
-**Worlds**
-- World 1: Ruined City, Outskirts, Subway (boss: Zombie King)
-- World 2: Military Base, Hospital, Warehouse (boss: The Survivor, reward: gun)
+**Features**
+- 6 worlds, 18 levels, 5 boss fights
+- Easy / Medium / Hard difficulty
+- Character creator with unlockable weapons, hats and outfits
+- Procedural music and sound effects (no audio files)
+- Achievements, including special hats for hard-mode and no-death clears
 
-Progress and your custom character are saved in your browser.
-
+Progress, character and achievements are saved in your browser.
